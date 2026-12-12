@@ -53,7 +53,7 @@ Versão web interativa do clássico Snake construída com HTML, CSS e JavaScript
 ## 🌐 Contato
 <div align="center">
   <a href="mailto:oliveiraeuzebioe@gmail.com"><img src="https://img.shields.io/badge/Gmail-000?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/erik-o-97a5162a9/"><img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/erik-oliveira-dev/"><img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://x.com/NinoDink"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white"/></a>
   <a href="https://www.instagram.com/nino.dink/"><img src="https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </div>
