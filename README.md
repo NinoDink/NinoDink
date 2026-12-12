@@ -16,7 +16,6 @@ Atualmente busco oportunidades como **Desenvolvedor Júnior** para aplicar meus 
     <img src="https://img.shields.io/badge/MySQL-000?style=for-the-badge&logo=mysql&logoColor=005C84">
     <img src="https://img.shields.io/badge/SQLite-000?style=for-the-badge&logo=sqlite&logoColor=07405E">
     <img src="https://img.shields.io/badge/Amazon_AWS-000?style=for-the-badge&logo=amazon-aws&logoColor=FF9900">
-    <img src="https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python&logoColor=3776AB">
   </p>
 
   <!-- Desenvolvimento Web -->
