@@ -1,4 +1,3 @@
-markdown
 ## 👨‍💻 Sobre mim
 Sou estudante de **Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)** apaixonado por construir soluções eficientes de ponta a ponta.
 
@@ -61,4 +60,3 @@ Versão web interativa do clássico Snake construída com HTML, CSS e JavaScript
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=8732a8&section=footer"/>
-Use code with caution.
